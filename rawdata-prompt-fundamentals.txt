@@ -1,0 +1,196 @@
+1.3 - Prompt Engineering Fundamentals
+
+
+
+Introduction
+You already know how to give instructions. You do it every day—briefing a colleague, writing an email, explaining what you need from a vendor. Some instructions work. Some don't. The difference usually comes down to how clear you were about context, constraints, and what success looks like.
+
+Prompt engineering works the same way.
+
+It's not about finding magic words or asking politely. It's about being clear enough that the person—or in this case, the model—can actually deliver what you need. "Make dinner" leaves everything to interpretation. "Make pasta carbonara for two, no cream, ready in 30 minutes" gets you exactly what you want.
+
+As an AI consultant, this is the skill that unlocks everything else. Every client deliverable, every workflow, every automated system you build starts with how well you can translate intent into instruction. Get it right and you can prototype in minutes, deliver polished work in hours, and build systems that run without you. Get it wrong and you're stuck in an edit loop, rescuing outputs that missed the mark from the start.
+
+Learning to prompt also changes how you think about work. You start breaking down requests into clear components. Setting constraints that guide without limiting. Iterating based on what actually moves the outcome forward. It's the same muscle engineers and product managers use when they write specs—and you can build it faster than you think.
+
+The consultants who treat prompting like a craft—who build libraries, version their prompts, and refine them like code—are landing clients faster and delivering at a different level of quality.
+
+This section covers the fundamentals: how to structure a prompt that works, the core patterns you'll use daily, and the errors that burn time and credibility. Exactly what matters when there's a client waiting for an answer.
+
+The 5 Elements of a Well-Designed Prompt
+Every reliable prompt contains five parts. Skip one and your output drifts.
+
+1. Context
+What's the situation? Who's this for? What problem are you solving? Context tells the model why this task exists. Without it, you get generic answers that don't fit the actual use case.
+
+Weak:
+
+Summarize this report.
+Strong:
+
+This is a Q2 earnings report for a B2B SaaS company. Summarize it for investors who care about recurring revenue and customer retention.
+The second version tells the model what to prioritize and who's reading. That shapes everything—word choice, focus, length.
+
+2. Role
+Who should the model be? Roles frame expertise, tone, and vocabulary. A "copywriter" gives you different output than a "brand strategist" or "demand gen specialist." Get specific.
+
+Weak:
+
+You are a writer.
+Strong:
+
+You're a SaaS copywriter with 8 years of experience writing onboarding emails that convert trial users to paying customers.
+Specific roles produce specific thinking. Generic roles produce generic work.
+
+3. Task
+What do you want done? Be direct. State the outcome, not just the topic. Tell the model exactly what success looks like.
+
+Weak:
+
+Make this better.
+Strong:
+
+Rewrite this paragraph to sound more confident and professional. Keep it under 100 words.
+The clearer your instruction, the less the model has to guess.
+
+4. Constraints
+What are the rules? Constraints define boundaries—tone, length, scope, style. They keep the output usable. Without them, you get responses that run too long, miss the tone, or wander off-topic.
+
+Weak:
+
+Write a marketing plan for a fitness app.
+Strong:
+
+Write a 300-word marketing plan for a fitness app targeting busy professionals. Focus on three channels: LinkedIn ads, influencer partnerships, and SEO content. Use a professional tone.
+
+Constraints turn creativity into something you can actually use.
+
+5. Format
+What should the output look like? Define structure so the model doesn't have to guess. Formatting isn't decoration—it's specification.
+
+Weak:
+
+List the key points.
+Strong:
+
+Summarize this in three sections:
+
+- **Key Findings** – bullet points
+- **Risks** – one short paragraph
+- **Next Steps** – numbered list
+When you specify format, you get structured, reusable outputs instead of walls of text.
+
+Core Prompt Patterns
+Once you understand the five components, you can apply them across different prompt types. Here are the patterns you'll use most.
+
+Zero-Shot Prompting
+Zero-shot means giving the model a clear instruction with no examples. It's the fastest way to get output.
+
+When to use it:
+
+The task is straightforward
+
+You're exploring what the model can do
+
+You don't have examples yet
+
+Example: Strategy Brainstorm
+
+You're a strategy consultant working with a fintech startup. Generate 8 workshop ideas that help non-technical founders understand how to apply AI in customer service operations.
+Example: Executive Summary
+
+Read this 5-page product brief. Write a 200-word summary for the executive team. Focus on market opportunity, competitive positioning, and go-to-market risks.
+Zero-shot works when you've nailed all five components. It's fast but less consistent than showing examples.
+
+Role-Based Prompting
+This is about shaping the model's perspective. The more specific the role, the more grounded the output.
+
+Example:
+
+You're a senior recruiter at a Series B SaaS company hiring a lead product designer. Write a short, personalized LinkedIn outreach message to a candidate currently working at Figma. Keep it under 120 words.
+The role creates realism. You're not just asking for "a message"—you're asking for one from a specific vantage point.
+
+Few-Shot Prompting
+Few-shot means teaching by example. You show the model what good looks like, then ask it to replicate the pattern.
+
+Example: Sentiment Classification
+
+Classify customer feedback as Positive, Neutral, or Negative.
+
+Examples:
+
+- 'Love the new dashboard!' → Positive
+- 'Setup was confusing.' → Negative
+- 'The app works as expected.' → Neutral
+
+Now classify this:
+
+“I like the features but onboarding took longer than I expected.”
+Few-shot gives you control over tone, style, and nuance. It's especially useful for client-facing work where consistency matters.
+
+Chain-of-Thought Prompting
+For reasoning tasks, ask the model to show its work.
+
+Example:
+
+Analyze this email marketing funnel. Think step-by-step: identify the key stages, estimate where drop-off is happening, and propose three hypotheses for why.
+Adding "think step-by-step" or "show your reasoning" pushes the model to work through logic instead of jumping to conclusions.
+
+Sequential (Z-Pattern) Prompting
+This approach breaks tasks into phases: summarize, then analyze, then create.
+
+Example:
+
+First, summarize this client brief in two sentences. Then, list the three biggest pain points. Finally, write a positioning statement that addresses those pain points in under 50 words.
+Sequencing helps the model digest information before generating output. It's like asking someone to read before they write.
+
+Common Mistakes (and How to Fix Them)
+Being too vague
+
+What happens: The model fills gaps with generic filler.
+
+How to fix: Specify audience, purpose, and goal.
+
+Over-politeness
+
+What happens: Phrases like "please" and "if you could" waste tokens and blur intent.
+
+How to fix: Be direct. Treat it like briefing a colleague.
+
+No constraints
+
+What happens: Output runs long, misses tone, or goes off-track.
+
+How to fix: Set clear limits on length, tone, and scope.
+
+Missing format
+
+What happens: You get dense paragraphs when you wanted a list or table.
+
+How to fix: Define structure explicitly.
+
+Stacking too many tasks
+
+What happens: Conflicting instructions cancel each other out.
+
+How to fix: Break complex requests into numbered steps.
+
+Stopping after one try
+
+What happens: You accept mediocre output instead of refining it.
+
+How to fix: Iterate. Prompting is design work, not a lottery.
+
+Building Your Prompt Library
+Your best prompts shouldn't live in chat history. They should live in a library you can reuse and refine.
+
+Treat prompts like code: document them, version them, test them across use cases. Over time, you'll build a collection of templates that work reliably—meeting summaries, client briefs, proposal drafts, research reports.
+
+A good prompt library doesn't just save time. It scales quality. Anyone on your team (or any client you work with) can use your prompts to generate strong, consistent output without reinventing the process every time.
+
+Start small. Save the prompts that work. Refine the ones that don't. Within a few weeks, you'll have infrastructure that compounds every time you use it.
+
+Conclusion
+This section covered the mechanics—how to structure prompts that work and the patterns you'll use most often.
+
+Prompt engineering doesn't stop here. As you build more complex systems, you'll start designing prompts that create other prompts, building evaluation layers, and chaining outputs together into full workflows. That's where things get interesting. And we’ll cover it soon.

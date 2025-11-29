@@ -1,0 +1,39 @@
+I have uploaded a text file with prompts interspersed in it. Your job is to find these prompts and create a code library table. The prompts in the text start with a title, a multi-line prompt text, and ends in 2 CR/LF entries. Each entry in the table shall have the title, the list of variables (if any) and the actual prompt text. If no variables are found, enter <none>. If no title is found, enter <untitled>.
+
+Here's one example where the text starts with Example, and the title is Client Brief to Strategy Deck:
+
+Example: Client Brief to Strategy Deck
+
+Step 1: Extract
+Read this client brief. List:
+- Business objective
+- Target audience
+- Key constraints
+- Success metrics
+
+Step 2: Analyze
+Based on what you extracted, identify three strategic approaches that hit the business objective while respecting constraints.
+
+Step 3: Draft
+Use those approaches to write a one-page executive summary. Confident, professional tone. Focus on expected outcomes and next steps.
+
+Step 4: Critique
+Review the summary. Find weak reasoning, vague language, or unsupported claims. List specific fixes.
+
+Step 5: Refine
+Rewrite the summary with those fixes. Keep it under 300 words.
+
+
+
+And here's an example that starts with the word Pattern:
+
+Pattern: Clarification Requests
+
+Before proceeding, check if the brief includes:
+- Target audience
+- Budget range
+- Timeline
+
+If any are missing, list what's missing and ask for clarification instead of making assumptions.
+
+
